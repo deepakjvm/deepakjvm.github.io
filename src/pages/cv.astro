@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TimeLineElement from "../components/cv/TimeLine.astro";
+---
+
+<BaseLayout title="Resume" sideBarActiveItemID="cv">
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Profile</div>
+  </div>
+
+  <div class="mb-10 text-justify">
+    Full-stack developer with experience building internal enterprise tools
+    using Java, Spring Boot and React. Strong focus on practical business
+    solutions and independent ownership.
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Education</div>
+  </div>
+
+  <div class="time-line-container grid gap-4 mb-10">
+    <TimeLineElement
+      title="B.Tech. Computer Science and Engineering"
+      subtitle="2020 to 2024 at Lovely Professional University, Jalandhar, India"
+    />
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Experience</div>
+  </div>
+
+  <div class="time-line-container mb-10">
+    <TimeLineElement
+      title="Graduate Apprentice Trainee at HPCL Mumbai Refinery"
+      subtitle="From May 2025 to May 2026 at HPCL Mumbai Refinery, Mumbai, India"
+    >
+      Solo developer of Fire & Safety Dashboard using Spring Boot and Thymeleaf,
+      designed in-app database and handled external APIs effectively. Developed
+      Fire & Safety Web Portal, streamlining navigation and improving content
+      discoverability through a responsive, modern UI built with Bootstrap.
+    </TimeLineElement>
+    <TimeLineElement
+      title="Web Developer at Adjectus"
+      subtitle="From August 2026 to Present at Adjectus, Noida, India"
+    >
+      Developing an audit operations management system for scheduling,
+      assigning and billing audits across clients, stores and auditors. Built
+      data-driven React + TypeScript interfaces and Spring Boot REST services
+      with JPA queries and complex validations.
+    </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Skills</div>
+  </div>
+
+  <ul class="list-disc md:columns-5 columns-2 mx-6">
+    <li>Java</li>
+    <li>Spring Boot</li>
+    <li>Spring</li>
+    <li>Hibernate</li>
+    <li>Flyway</li>
+    <li>SQL</li>
+    <li>PostgreSQL</li>
+    <li>Json Web Token</li>
+    <li>Linux</li>
+  </ul>
+</BaseLayout>

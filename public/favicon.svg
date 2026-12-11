@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#191C17"/>
+  <!-- Muted sage-green steam wisps -->
+  <path d="M24.5 21C22.8 18.2 26.2 15.6 24.5 12.5" stroke="#7AA84B" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M33.5 21C31.8 18.2 35.2 15.6 33.5 12.5" stroke="#7AA84B" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Handle -->
+  <path d="M41.5 30.5H45C48.5 30.5 50.5 33 50.5 36.2C50.5 39.4 48.5 42 45 42H41" stroke="#E5E7DF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mug body -->
+  <path d="M15.5 27.5H42.5V40C42.5 46.5 37.5 50.5 29 50.5C20.5 50.5 15.5 46.5 15.5 40V27.5Z" fill="#F3F4EF"/>
+  <!-- Subtle right-side shading on mug -->
+  <path d="M34 27.5H42.5V40C42.5 46.5 37.5 50.5 29 50.5C33.5 49.5 34 45 34 40V27.5Z" fill="#DFE2D8"/>
+  <!-- Coffee surface rim -->
+  <ellipse cx="29" cy="27.5" rx="13.5" ry="3.4" fill="#7A4B2E" stroke="#F3F4EF" stroke-width="2"/>
+</svg>
